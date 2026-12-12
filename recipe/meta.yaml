@@ -3,7 +3,7 @@
 
 package:
   name: r-poibin
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0ad079ed0b9eae86369bc24c580b6cc5172fac48ad4efbe829b6db71f7edbcf8
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
